@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#160B14"/><stop offset="0.45" stop-color="#22101F"/><stop offset="1" stop-color="#5A1A2E"/></linearGradient></defs>
+  <rect width="560" height="300" rx="16" fill="url(#g)"/>
+  <g fill="none" stroke="#B89B5E" stroke-opacity=".3" stroke-width="2"><path d="M30 260 H200 L230 230 H330"/><path d="M380 40 H520"/><path d="M420 40 V90 H520"/></g>
+  <g transform="translate(380,120)"><rect width="90" height="150" rx="14" fill="#22101F" stroke="#B89B5E" stroke-width="3"/><path d="M18 95 C30 75 40 115 52 92 S70 85 74 100" fill="none" stroke="#B89B5E" stroke-width="3" stroke-linecap="round"/><rect x="18" y="30" width="54" height="6" rx="3" fill="#B89B5E"/><rect x="18" y="46" width="40" height="6" rx="3" fill="#B28583" opacity=".6"/></g>
+  <text x="36" y="70" font-family="Consolas,monospace" font-size="15" fill="#B28583" letter-spacing="2">eCMR · DARE2BECOME</text>
+  <text x="36" y="118" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="38" fill="#ffffff">FacturCMR</text>
+</svg>

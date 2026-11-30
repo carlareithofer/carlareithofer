@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160B14"/><stop offset="0.45" stop-color="#22101F"/><stop offset="1" stop-color="#5A1A2E"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E3D3A2"/><stop offset="0.5" stop-color="#B89B5E"/><stop offset="1" stop-color="#8A7140"/>
+    </linearGradient>
+    <style>
+      .tr{fill:none;stroke:#B89B5E;stroke-opacity:.35;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .pulse{fill:none;stroke:#E3D3A2;stroke-width:3;stroke-linecap:round;stroke-dasharray:40 900;animation:run 4s linear infinite}
+      .p2{animation-delay:1.3s}.p3{animation-delay:2.6s}
+      @keyframes run{from{stroke-dashoffset:940}to{stroke-dashoffset:0}}
+      .pad{fill:#0B090C;stroke:#B89B5E;stroke-width:2}
+      .led{fill:#B28583;animation:blink 2s ease-in-out infinite}
+      @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+      .name{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;font-size:64px;letter-spacing:-1px}
+      .sub{font-family:Consolas,'Courier New',monospace;font-size:19px;fill:#EDE4D3;letter-spacing:1px}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <path class="tr" d="M700 40 H860 L900 80 H1160"/>
+  <path class="tr" d="M760 120 H940 L980 160 H1160"/>
+  <path class="tr" d="M840 220 H880 L920 260 H1100"/>
+  <path class="tr" d="M980 160 V230 H1060"/>
+  <path class="pulse" d="M700 40 H860 L900 80 H1160"/>
+  <path class="pulse p2" d="M760 120 H940 L980 160 H1160"/>
+  <path class="pulse p3" d="M840 220 H880 L920 260 H1100"/>
+  <g class="pad"><circle cx="700" cy="40" r="6"/><circle cx="760" cy="120" r="6"/><circle cx="840" cy="220" r="6"/><circle cx="1060" cy="230" r="6"/><circle cx="1100" cy="260" r="6"/></g>
+  <rect x="1010" y="95" width="90" height="46" rx="5" fill="#22101F" stroke="#B89B5E" stroke-opacity=".6"/>
+  <text x="1055" y="124" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#B28583">U1</text>
+  <circle class="led" fill="#B28583" cx="860" cy="200" r="7"/>
+  <text x="70" y="140" class="name" fill="url(#txt)">Carla Reithofer</text>
+  <text x="72" y="185" class="sub">ELECTRONICS STUDENT  /  POLITEHNICA BUCHAREST, FILS</text>
+  <text x="72" y="220" class="sub" fill-opacity=".7">circuits · embedded C++ · tools that solve real problems</text>
+</svg>
